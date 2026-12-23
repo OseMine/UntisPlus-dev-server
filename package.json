@@ -2,20 +2,61 @@
   "name": "untisplus-dev-server",
   "version": "1.0.0",
   "description": "Dev server to simulate WebUntis API for Untis+ app",
-  "main": "src/index.js",
+  "main": "dist/index.js",
   "type": "module",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "build": "tsc && vite build --mode production",
+    "start": "node dist/index.js",
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "admin:dev": "vite --mode development",
+    "admin:build": "vite build --mode production",
+    "openapi": "echo 'OpenAPI generation has known esbuild parsing issues with large object literals. See scripts/generate-openapi.mjs for manual generation.'"
   },
   "dependencies": {
+    "@sentropic/engram": "^0.36.0",
     "cookie-parser": "^1.4.6",
     "cors": "^2.8.5",
-    "dotenv": "^16.3.1",
-    "express": "^4.18.2",
-    "uuid": "^9.0.1"
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pino": "^9.0.0",
+    "pino-pretty": "^11.0.0",
+    "uuid": "^9.0.1",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
-    "selfsigned": "^5.5.0"
-  }
+    "@eslint/js": "^10.0.1",
+    "@types/cookie-parser": "^1.4.7",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.12",
+    "@types/uuid": "^9.0.8",
+    "eslint": "^9.2.0",
+    "globals": "^15.1.0",
+    "selfsigned": "^5.5.0",
+    "tsx": "^4.11.0",
+    "typescript": "^5.4.5",
+    "typescript-eslint": "^8.77.0",
+    "undici": "^8.14.1",
+    "vite": "^5.2.11",
+    "vitest": "^1.6.0"
+  },
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OseMine/UntisPlus-dev-server.git"
+  },
+  "keywords": [],
+  "types": "./dist/index.d.ts",
+  "bugs": {
+    "url": "https://github.com/OseMine/UntisPlus-dev-server/issues"
+  },
+  "homepage": "https://github.com/OseMine/UntisPlus-dev-server#readme"
 }

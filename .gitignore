@@ -1,7 +1,32 @@
-data/
+# Build outputs
+dist/
+dist-public/
+public/openapi.json
+public/assets/
+
+# Dependencies
 node_modules/
+
+# Environment & secrets
 .env
-cert.pem
+*.pem
+*.mobileconfig
 cookies.txt
-key.pem
-UntisPlusDevCert.mobileconfig
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Engram (local knowledge graph)
+.engram/
+
+# Test artifacts
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+npm-debug.log*

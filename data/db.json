@@ -1,0 +1,1285 @@
+{
+  "schema": 1,
+  "school": {
+    "name": "demo",
+    "longName": "Demo-Gymnasium Musterstadt"
+  },
+  "schoolYear": {
+    "id": 1,
+    "name": "2026/27",
+    "startDate": 20260831,
+    "endDate": 20270630
+  },
+  "classes": [
+    {
+      "id": 45,
+      "name": "5A",
+      "longName": "Klasse 5A",
+      "teacherId": 1,
+      "roomId": 1
+    },
+    {
+      "id": 46,
+      "name": "5B",
+      "longName": "Klasse 5B",
+      "teacherId": 3,
+      "roomId": 2
+    },
+    {
+      "id": 47,
+      "name": "6A",
+      "longName": "Klasse 6A",
+      "teacherId": 5,
+      "roomId": 4
+    },
+    {
+      "id": 48,
+      "name": "7A",
+      "longName": "Klasse 7A",
+      "teacherId": 7,
+      "roomId": 5
+    }
+  ],
+  "teachers": [
+    {
+      "id": 1,
+      "name": "Weber, Anna",
+      "longName": "Frau Weber",
+      "email": "a.weber@demo.schule",
+      "initials": "AW"
+    },
+    {
+      "id": 2,
+      "name": "Schmidt, Jonas",
+      "longName": "Herr Schmidt",
+      "email": "j.schmidt@demo.schule",
+      "initials": "JS"
+    },
+    {
+      "id": 3,
+      "name": "Müller, Lena",
+      "longName": "Frau Müller",
+      "email": "l.mueller@demo.schule",
+      "initials": "LM"
+    },
+    {
+      "id": 4,
+      "name": "Fischer, Tim",
+      "longName": "Herr Fischer",
+      "email": "t.fischer@demo.schule",
+      "initials": "TF"
+    },
+    {
+      "id": 5,
+      "name": "Becker, Sarah",
+      "longName": "Frau Becker",
+      "email": "s.becker@demo.schule",
+      "initials": "SB"
+    },
+    {
+      "id": 6,
+      "name": "Hoffmann, Paul",
+      "longName": "Herr Hoffmann",
+      "email": "p.hoffmann@demo.schule",
+      "initials": "PH"
+    },
+    {
+      "id": 7,
+      "name": "Koch, Marie",
+      "longName": "Frau Koch",
+      "email": "m.koch@demo.schule",
+      "initials": "MK"
+    },
+    {
+      "id": 8,
+      "name": "Richter, David",
+      "longName": "Herr Richter",
+      "email": "d.richter@demo.schule",
+      "initials": "DR"
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "name": "M",
+      "longName": "Mathematik",
+      "color": "#EF4444"
+    },
+    {
+      "id": 2,
+      "name": "D",
+      "longName": "Deutsch",
+      "color": "#3B82F6"
+    },
+    {
+      "id": 3,
+      "name": "E",
+      "longName": "Englisch",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": 4,
+      "name": "B",
+      "longName": "Biologie",
+      "color": "#10B981"
+    },
+    {
+      "id": 5,
+      "name": "G",
+      "longName": "Geschichte",
+      "color": "#F59E0B"
+    },
+    {
+      "id": 6,
+      "name": "S",
+      "longName": "Sport",
+      "color": "#06B6D4"
+    },
+    {
+      "id": 7,
+      "name": "KU",
+      "longName": "Kunst",
+      "color": "#EC4899"
+    },
+    {
+      "id": 8,
+      "name": "MU",
+      "longName": "Musik",
+      "color": "#84CC16"
+    },
+    {
+      "id": 9,
+      "name": "PH",
+      "longName": "Physik",
+      "color": "#6366F1"
+    },
+    {
+      "id": 10,
+      "name": "INF",
+      "longName": "Informatik",
+      "color": "#FF0000"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "name": "R101",
+      "longName": "Raum 101"
+    },
+    {
+      "id": 2,
+      "name": "R102",
+      "longName": "Raum 110"
+    },
+    {
+      "id": 3,
+      "name": "R110",
+      "longName": "Raum 110"
+    },
+    {
+      "id": 4,
+      "name": "R201",
+      "longName": "Raum 201"
+    },
+    {
+      "id": 5,
+      "name": "R202",
+      "longName": "Raum 202"
+    },
+    {
+      "id": 6,
+      "name": "SP1",
+      "longName": "Sporthalle 1"
+    },
+    {
+      "id": 7,
+      "name": "MU1",
+      "longName": "Musikraum"
+    },
+    {
+      "id": 8,
+      "name": "KU1",
+      "longName": "Kunstraum"
+    },
+    {
+      "id": 9,
+      "name": "PC1",
+      "longName": "PC-Raum 1"
+    }
+  ],
+  "students": [
+    {
+      "id": 124,
+      "classId": 45,
+      "firstName": "Emma",
+      "lastName": "Braun"
+    },
+    {
+      "id": 125,
+      "classId": 45,
+      "firstName": "Noah",
+      "lastName": "Stein"
+    },
+    {
+      "id": 126,
+      "classId": 46,
+      "firstName": "Mia",
+      "lastName": "Wolf"
+    },
+    {
+      "id": 127,
+      "classId": 46,
+      "firstName": "Leon",
+      "lastName": "Hahn"
+    },
+    {
+      "id": 128,
+      "classId": 47,
+      "firstName": "Lena",
+      "lastName": "Voß"
+    },
+    {
+      "id": 129,
+      "classId": 47,
+      "firstName": "Finn",
+      "lastName": "Brandt"
+    },
+    {
+      "id": 130,
+      "classId": 48,
+      "firstName": "Lina",
+      "lastName": "Kruger"
+    },
+    {
+      "id": 131,
+      "classId": 48,
+      "firstName": "Tom",
+      "lastName": "Berger"
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "classId": 45,
+      "weekday": 1,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 1,
+      "teacherId": 2,
+      "roomId": 1
+    },
+    {
+      "id": 2,
+      "classId": 45,
+      "weekday": 1,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 1
+    },
+    {
+      "id": 3,
+      "classId": 45,
+      "weekday": 1,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 2
+    },
+    {
+      "id": 4,
+      "classId": 45,
+      "weekday": 1,
+      "period": 4,
+      "startTime": 1025,
+      "endTime": 1110,
+      "subjectId": 4,
+      "teacherId": 4,
+      "roomId": 3
+    },
+    {
+      "id": 5,
+      "classId": 45,
+      "weekday": 2,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 2
+    },
+    {
+      "id": 6,
+      "classId": 45,
+      "weekday": 2,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 7,
+      "classId": 45,
+      "weekday": 2,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 1,
+      "teacherId": 2,
+      "roomId": 1
+    },
+    {
+      "id": 8,
+      "classId": 45,
+      "weekday": 2,
+      "period": 4,
+      "startTime": 1025,
+      "endTime": 1110,
+      "subjectId": 6,
+      "teacherId": 6,
+      "roomId": 6
+    },
+    {
+      "id": 9,
+      "classId": 45,
+      "weekday": 3,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 10,
+      "classId": 45,
+      "weekday": 3,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 4,
+      "teacherId": 4,
+      "roomId": 3
+    },
+    {
+      "id": 11,
+      "classId": 45,
+      "weekday": 3,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 1
+    },
+    {
+      "id": 12,
+      "classId": 45,
+      "weekday": 3,
+      "period": 5,
+      "startTime": 1120,
+      "endTime": 1205,
+      "subjectId": 7,
+      "teacherId": 7,
+      "roomId": 8
+    },
+    {
+      "id": 13,
+      "classId": 45,
+      "weekday": 4,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 1,
+      "teacherId": 2,
+      "roomId": 1
+    },
+    {
+      "id": 14,
+      "classId": 45,
+      "weekday": 4,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 6,
+      "teacherId": 6,
+      "roomId": 6
+    },
+    {
+      "id": 15,
+      "classId": 45,
+      "weekday": 4,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 4
+    },
+    {
+      "id": 16,
+      "classId": 45,
+      "weekday": 4,
+      "period": 4,
+      "startTime": 1025,
+      "endTime": 1110,
+      "subjectId": 8,
+      "teacherId": 8,
+      "roomId": 7
+    },
+    {
+      "id": 17,
+      "classId": 45,
+      "weekday": 5,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 4
+    },
+    {
+      "id": 18,
+      "classId": 45,
+      "weekday": 5,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 1,
+      "teacherId": 2,
+      "roomId": 1
+    },
+    {
+      "id": 19,
+      "classId": 45,
+      "weekday": 5,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 20,
+      "classId": 45,
+      "weekday": 5,
+      "period": 4,
+      "startTime": 1025,
+      "endTime": 1110,
+      "subjectId": 8,
+      "teacherId": 8,
+      "roomId": 7
+    },
+    {
+      "id": 21,
+      "classId": 46,
+      "weekday": 1,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 22,
+      "classId": 46,
+      "weekday": 1,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 2
+    },
+    {
+      "id": 23,
+      "classId": 46,
+      "weekday": 1,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 1,
+      "teacherId": 6,
+      "roomId": 1
+    },
+    {
+      "id": 24,
+      "classId": 46,
+      "weekday": 2,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 4,
+      "teacherId": 4,
+      "roomId": 3
+    },
+    {
+      "id": 25,
+      "classId": 46,
+      "weekday": 2,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 26,
+      "classId": 46,
+      "weekday": 2,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 5
+    },
+    {
+      "id": 27,
+      "classId": 46,
+      "weekday": 3,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 1,
+      "teacherId": 6,
+      "roomId": 1
+    },
+    {
+      "id": 28,
+      "classId": 46,
+      "weekday": 3,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 6,
+      "teacherId": 2,
+      "roomId": 6
+    },
+    {
+      "id": 29,
+      "classId": 46,
+      "weekday": 3,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 8,
+      "teacherId": 8,
+      "roomId": 7
+    },
+    {
+      "id": 30,
+      "classId": 46,
+      "weekday": 4,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 5
+    },
+    {
+      "id": 31,
+      "classId": 46,
+      "weekday": 4,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 2
+    },
+    {
+      "id": 32,
+      "classId": 46,
+      "weekday": 5,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 33,
+      "classId": 46,
+      "weekday": 5,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 1,
+      "teacherId": 6,
+      "roomId": 1
+    },
+    {
+      "id": 34,
+      "classId": 47,
+      "weekday": 1,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 5
+    },
+    {
+      "id": 35,
+      "classId": 47,
+      "weekday": 1,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 9,
+      "teacherId": 6,
+      "roomId": 9
+    },
+    {
+      "id": 36,
+      "classId": 47,
+      "weekday": 1,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 37,
+      "classId": 47,
+      "weekday": 2,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 1,
+      "teacherId": 2,
+      "roomId": 1
+    },
+    {
+      "id": 38,
+      "classId": 47,
+      "weekday": 2,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 39,
+      "classId": 47,
+      "weekday": 2,
+      "period": 4,
+      "startTime": 1025,
+      "endTime": 1110,
+      "subjectId": 6,
+      "teacherId": 4,
+      "roomId": 6
+    },
+    {
+      "id": 40,
+      "classId": 47,
+      "weekday": 3,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 2
+    },
+    {
+      "id": 41,
+      "classId": 47,
+      "weekday": 3,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 9,
+      "teacherId": 6,
+      "roomId": 9
+    },
+    {
+      "id": 42,
+      "classId": 47,
+      "weekday": 3,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 5
+    },
+    {
+      "id": 43,
+      "classId": 47,
+      "weekday": 4,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 44,
+      "classId": 47,
+      "weekday": 4,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 7,
+      "teacherId": 7,
+      "roomId": 8
+    },
+    {
+      "id": 45,
+      "classId": 47,
+      "weekday": 5,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 1,
+      "teacherId": 2,
+      "roomId": 1
+    },
+    {
+      "id": 46,
+      "classId": 47,
+      "weekday": 5,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 4,
+      "teacherId": 4,
+      "roomId": 3
+    },
+    {
+      "id": 47,
+      "classId": 48,
+      "weekday": 1,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 3,
+      "teacherId": 3,
+      "roomId": 3
+    },
+    {
+      "id": 48,
+      "classId": 48,
+      "weekday": 1,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 9,
+      "teacherId": 2,
+      "roomId": 9
+    },
+    {
+      "id": 49,
+      "classId": 48,
+      "weekday": 1,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 1,
+      "teacherId": 6,
+      "roomId": 1
+    },
+    {
+      "id": 50,
+      "classId": 48,
+      "weekday": 2,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 2
+    },
+    {
+      "id": 51,
+      "classId": 48,
+      "weekday": 2,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 5
+    },
+    {
+      "id": 52,
+      "classId": 48,
+      "weekday": 2,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 7,
+      "teacherId": 7,
+      "roomId": 8
+    },
+    {
+      "id": 53,
+      "classId": 48,
+      "weekday": 3,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 4,
+      "teacherId": 4,
+      "roomId": 3
+    },
+    {
+      "id": 54,
+      "classId": 48,
+      "weekday": 3,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 1,
+      "teacherId": 6,
+      "roomId": 1
+    },
+    {
+      "id": 55,
+      "classId": 48,
+      "weekday": 3,
+      "period": 3,
+      "startTime": 935,
+      "endTime": 1020,
+      "subjectId": 8,
+      "teacherId": 8,
+      "roomId": 7
+    },
+    {
+      "id": 56,
+      "classId": 48,
+      "weekday": 4,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 5,
+      "teacherId": 5,
+      "roomId": 5
+    },
+    {
+      "id": 57,
+      "classId": 48,
+      "weekday": 4,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 9,
+      "teacherId": 2,
+      "roomId": 9
+    },
+    {
+      "id": 58,
+      "classId": 48,
+      "weekday": 5,
+      "period": 1,
+      "startTime": 745,
+      "endTime": 830,
+      "subjectId": 1,
+      "teacherId": 6,
+      "roomId": 1
+    },
+    {
+      "id": 59,
+      "classId": 48,
+      "weekday": 5,
+      "period": 2,
+      "startTime": 835,
+      "endTime": 920,
+      "subjectId": 2,
+      "teacherId": 1,
+      "roomId": 2
+    },
+    {
+      "id": 60,
+      "classId": 45,
+      "weekday": 1,
+      "period": 5,
+      "startTime": 1120,
+      "endTime": 1205,
+      "subjectId": 10,
+      "teacherId": 1,
+      "roomId": 1
+    }
+  ],
+  "homework": [
+    {
+      "id": 1,
+      "classId": 45,
+      "subjectId": 1,
+      "teacherId": 2,
+      "lessonId": 1,
+      "text": "Bearbeite Aufgaben 1–10 auf Seite 45.",
+      "dueDate": 20261226,
+      "isDone": false
+    },
+    {
+      "id": 2,
+      "classId": 45,
+      "subjectId": 3,
+      "teacherId": 3,
+      "lessonId": 5,
+      "text": "Lies Kapitel 3 und schreibe eine Zusammenfassung.",
+      "dueDate": 20261228,
+      "isDone": false
+    },
+    {
+      "id": 3,
+      "classId": 45,
+      "subjectId": 4,
+      "teacherId": 4,
+      "lessonId": 8,
+      "text": "Erstelle ein Plakat über den Frosch.",
+      "dueDate": 20261231,
+      "isDone": false
+    },
+    {
+      "id": 4,
+      "classId": 45,
+      "subjectId": 2,
+      "teacherId": 1,
+      "lessonId": 3,
+      "text": "Übungsblatt 4 bearbeiten.",
+      "dueDate": 20261224,
+      "isDone": true
+    },
+    {
+      "id": 5,
+      "classId": 46,
+      "subjectId": 3,
+      "teacherId": 3,
+      "lessonId": 30,
+      "text": "Vokabeln Unit 2 lernen.",
+      "dueDate": 20261227,
+      "isDone": false
+    },
+    {
+      "id": 6,
+      "classId": 47,
+      "subjectId": 1,
+      "teacherId": 2,
+      "lessonId": 44,
+      "text": "Bruchrechnung: Aufgaben 1–8.",
+      "dueDate": 20261229,
+      "isDone": false
+    }
+  ],
+  "absences": [
+    {
+      "id": 1,
+      "classId": 45,
+      "studentId": 123,
+      "subjectId": 1,
+      "date": 20261221,
+      "startTime": 835,
+      "endTime": 920,
+      "reason": "Krankheit",
+      "excused": true,
+      "text": "Attest liegt vor"
+    },
+    {
+      "id": 2,
+      "classId": 45,
+      "studentId": 123,
+      "subjectId": 3,
+      "date": 20261222,
+      "startTime": 745,
+      "endTime": 830,
+      "reason": "Arzttermin",
+      "excused": true,
+      "text": ""
+    },
+    {
+      "id": 3,
+      "classId": 46,
+      "studentId": 126,
+      "subjectId": 2,
+      "date": 20261224,
+      "startTime": 835,
+      "endTime": 920,
+      "reason": "Bus verpasst",
+      "excused": false,
+      "text": ""
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "scope": "news",
+      "subject": "Willkommen im neuen Schuljahr 2026/27",
+      "content": "Liebe Schülerinnen und Schüler, das neue Schuljahr beginnt am Montag um 07:45 Uhr. Wir freuen uns auf euch!",
+      "sender": "Schulleitung",
+      "sent": 1797764233286,
+      "read": false,
+      "recipients": [],
+      "attachments": []
+    },
+    {
+      "id": 2,
+      "scope": "news",
+      "subject": "Mathematik-Olympiade 2026",
+      "content": "Anmeldungen für die Mathematik-Olympiade sind bis zum 31. Oktober möglich. Weitere Infos bei Frau Weber.",
+      "sender": "Fachschaft Mathematik",
+      "sent": 1797937033286,
+      "read": false,
+      "recipients": [],
+      "attachments": []
+    },
+    {
+      "id": 3,
+      "scope": "inbox",
+      "subject": "Herzlich willkommen, Test User!",
+      "content": "Dein Zugang wurde erfolgreich eingerichtet. Der Stundenplan und die Hausaufgaben sind verfügbar.",
+      "sender": "Schulverwaltung",
+      "sent": 1797850633286,
+      "read": false,
+      "recipients": [
+        {
+          "id": 45,
+          "type": "CLASS"
+        }
+      ],
+      "attachments": []
+    },
+    {
+      "id": 4,
+      "scope": "inbox",
+      "subject": "Englisch-Zusatztraining am Dienstag",
+      "content": "Für alle Interessierten: Zusatztraining Englisch dienstags, 7. Stunde, Raum 101.",
+      "sender": "Frau Müller",
+      "sent": 1798005433286,
+      "read": false,
+      "recipients": [
+        {
+          "id": 45,
+          "type": "CLASS"
+        }
+      ],
+      "attachments": []
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "classIds": [
+        45
+      ],
+      "subjectId": 1,
+      "subject": "Mathematik",
+      "examType": "Schularbeit",
+      "date": 20270110,
+      "startTime": 850,
+      "endTime": 940,
+      "teachers": [
+        "Frau Weber"
+      ],
+      "teacherIds": [
+        2
+      ],
+      "rooms": [
+        "R101"
+      ],
+      "roomIds": [
+        1
+      ],
+      "description": "Kapitel 1–3: Natürliche Zahlen, Grundrechenarten"
+    },
+    {
+      "id": 2,
+      "classIds": [
+        45
+      ],
+      "subjectId": 3,
+      "subject": "Englisch",
+      "examType": "Vokabeltest",
+      "date": 20270118,
+      "startTime": 935,
+      "endTime": 1020,
+      "teachers": [
+        "Frau Müller"
+      ],
+      "teacherIds": [
+        3
+      ],
+      "rooms": [
+        "R102"
+      ],
+      "roomIds": [
+        2
+      ],
+      "description": "Unit 2: Wortschatz und Smalltalk"
+    },
+    {
+      "id": 3,
+      "classIds": [
+        45
+      ],
+      "subjectId": 2,
+      "subject": "Deutsch",
+      "examType": "Diktat",
+      "date": 20270126,
+      "startTime": 745,
+      "endTime": 830,
+      "teachers": [
+        "Frau Weber"
+      ],
+      "teacherIds": [
+        1
+      ],
+      "rooms": [
+        "R101"
+      ],
+      "roomIds": [
+        1
+      ],
+      "description": "Diktat „Der herbstliche Wald“"
+    },
+    {
+      "id": 4,
+      "classIds": [
+        45
+      ],
+      "subjectId": 4,
+      "subject": "Biologie",
+      "examType": "Stegreif",
+      "date": 20261213,
+      "startTime": 1025,
+      "endTime": 1110,
+      "teachers": [
+        "Herr Fischer"
+      ],
+      "teacherIds": [
+        4
+      ],
+      "rooms": [
+        "R201"
+      ],
+      "roomIds": [
+        4
+      ],
+      "description": "Aufbau von Blütenpflanzen"
+    },
+    {
+      "id": 5,
+      "classIds": [
+        47
+      ],
+      "subjectId": 9,
+      "subject": "Physik",
+      "examType": "Schularbeit",
+      "date": 20270213,
+      "startTime": 850,
+      "endTime": 940,
+      "teachers": [
+        "Herr Hoffmann"
+      ],
+      "teacherIds": [
+        6
+      ],
+      "rooms": [
+        "PC1"
+      ],
+      "roomIds": [
+        9
+      ],
+      "description": "Elektrizitätslehre: Schaltungen"
+    },
+    {
+      "id": 6,
+      "classIds": [
+        48
+      ],
+      "subjectId": 5,
+      "subject": "Geschichte",
+      "examType": "Referat",
+      "date": 20270307,
+      "startTime": 935,
+      "endTime": 1020,
+      "teachers": [
+        "Frau Becker"
+      ],
+      "teacherIds": [
+        5
+      ],
+      "rooms": [
+        "R202"
+      ],
+      "roomIds": [
+        5
+      ],
+      "description": "Präsentation: Das Mittelalter"
+    },
+    {
+      "id": 7,
+      "classIds": [
+        46
+      ],
+      "subjectId": 3,
+      "subject": "Englisch",
+      "examType": "Schularbeit",
+      "date": 20270201,
+      "startTime": 1120,
+      "endTime": 1205,
+      "teachers": [
+        "Frau Müller"
+      ],
+      "teacherIds": [
+        3
+      ],
+      "rooms": [
+        "R110"
+      ],
+      "roomIds": [
+        3
+      ],
+      "description": "Unit 1–2: Grammar and Writing"
+    }
+  ],
+  "holidays": [
+    {
+      "id": 1,
+      "name": "Herbstferien",
+      "longName": "Herbstferien 2026",
+      "startTime": 20261026,
+      "endTime": 20261030
+    },
+    {
+      "id": 2,
+      "name": "Weihnachtsferien",
+      "longName": "Weihnachtsferien 2026/27",
+      "startTime": 20261223,
+      "endTime": 20270104
+    },
+    {
+      "id": 3,
+      "name": "Osterferien",
+      "longName": "Osterferien 2027",
+      "startTime": 20270329,
+      "endTime": 20270409
+    },
+    {
+      "id": 4,
+      "name": "Pfingstferien",
+      "longName": "Pfingstferien 2027",
+      "startTime": 20270517,
+      "endTime": 20270521
+    }
+  ]
+}
